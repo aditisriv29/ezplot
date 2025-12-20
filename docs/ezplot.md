@@ -1,0 +1,4 @@
+
+# ezplot module
+
+::: ezplot.ezplot
